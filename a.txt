@@ -1,4 +1,0 @@
-Hello world
-Welcome in my file
-
-Welcome in this line of code from github
